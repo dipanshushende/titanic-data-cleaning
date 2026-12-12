@@ -1,0 +1,9 @@
+@"
+flask
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+gunicorn
+"@ | Set-Content -Path "requirements.txt" -Encoding UTF8
