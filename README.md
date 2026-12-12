@@ -5,8 +5,8 @@
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML%20Pipeline-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 
-> **Live Web App:** [Launch Interactive Dashboard](https://titanic-data-cleaning-week1.onrender.com) *(Update with your live deployment link)*  
-> **Source Code:** [`dipanshushende/titanic-data-cleaning-week1`](https://github.com/dipanshushende/titanic-data-cleaning-week1)
+> **Live Web App:** [Launch Interactive Dashboard](https://titanic-data-cleaning.onrender.com) *(Update with your exact Render URL once deployed)*  
+> **Source Code:** [`dipanshushende/titanic-data-cleaning`](https://github.com/dipanshushende/titanic-data-cleaning)
 
 An interactive web-based **Data Cleaning, Feature Engineering, and Exploratory Data Analysis (EDA) Pipeline** built with Python, Flask, Pandas, Scikit-Learn, and Seaborn. Users can inspect raw dataset diagnostics, run automated missing-value imputation and categorical encoding, visualize post-imputation distributions, and export a machine-learning-ready CSV directly from the browser.
 
